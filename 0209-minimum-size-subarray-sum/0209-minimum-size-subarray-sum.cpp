@@ -3,8 +3,8 @@ public:
     int minSubArrayLen(int target, vector<int>& nums) {
         int mini = INT_MAX;
         int n = nums.size();
+        int l = 0;
         int sum = 0;
-        int l = 0,r=0;
         for(int r = 0; r < n; r++){
             sum += nums[r];
             while(sum>=target){
@@ -13,7 +13,7 @@ public:
                 l++;
             }
         }
-        return (mini==INT_MAX) ? 0 : mini;
+        return (mini!=INT_MAX)? mini : 0;
     }
 };
 
