@@ -1,0 +1,23 @@
+class Solution {
+public:
+    int maximumSum(vector<int>& arr) {
+        int nodelete = arr[0];
+        int onedelete = INT_MIN;
+        int ans = arr[0];
+        for(int i = 1; i < arr.size(); i++){
+            int prevnodelete = nodelete;
+            int prevonedelete = onedelete;
+            nodelete = max((nodelete+arr[i]),arr[i]);
+            int v2;
+            if(prevonedelete == INT_MIN) v2 = arr[i];
+            else v2 = prevonedelete + arr[i];
+            onedelete = max(v2,prevnodelete);
+            ans = max(ans,max(nodelete,onedelete));
+        }
+        return ans;
+    }
+};
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
