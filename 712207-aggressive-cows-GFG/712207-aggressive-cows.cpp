@@ -19,7 +19,7 @@ class Solution {
         int n = arr.size();
         sort(arr.begin(),arr.end());
         int ans;
-        int low = 1,high = arr[n-1];
+        int low = 1,high = arr[n-1]-arr[0];
         while(low<=high){
             int mid = low+(high-low)/2;
             if(canAssign(arr,n,k,mid)){
