@@ -7,3 +7,6 @@ Output: -1
 Explanation: No element greater than 20 is found. So output is -1.Input: arr[] = [1, 1, 2, 8, 10, 11, 12, 19], x = 0
 Output: 0
 Explanation: Smallest number greater than 0 is 1, whose indices are 0 and 1. The index of the first occurrence is 0.
+
+Constraints:1 ≤ arr.size(), arr[i] ≤ 10^6
+0 ≤ x ≤ 10^6
